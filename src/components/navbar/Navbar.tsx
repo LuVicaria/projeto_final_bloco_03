@@ -1,10 +1,11 @@
+import { Link } from "react-router-dom"
 function Navbar() {
   return (
     <>
-      <div className="w-full flex justify-center py-4 bg-purple-400 text-white">
-        <div className="container flex justify-between items-center text-lg mx-8 max-w-6xl">
-          {/* Logo / título */}
-          <h1 className="font-bold text-2xl">Farmácia Femmina</h1>
+      <div className='w-full flex justify-center py-4 bg-purple-400 text-white'>
+            
+        <div className="container flex justify-between text-lg mx-8">
+        <Link to='/home' className="text-2xl font-bold">Femmina</Link>
 
           {/* Links de navegação */}
           <div className="flex gap-6">

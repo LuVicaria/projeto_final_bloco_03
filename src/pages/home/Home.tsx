@@ -1,7 +1,7 @@
 function Home() {
   return (
     <>
-      <div className="bg-purple-500 flex justify-center">
+      <div className="bg-purple-300 flex justify-center">
         <div className="container grid grid-cols-2 text-white">
           
           {/* Texto de boas-vindas */}

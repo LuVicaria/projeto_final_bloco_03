@@ -1,4 +1,4 @@
-import { FacebookLogoIcon, InstagramLogoIcon, LinkedinLogoIcon } from "@phosphor-icons/react"
+import { FacebookLogoIcon, InstagramLogoIcon } from "@phosphor-icons/react"
 
 function Footer() {
   const data = new Date().getFullYear()
@@ -18,9 +18,6 @@ function Footer() {
 
           {/* Ícones das redes sociais */}
           <div className="flex gap-4">
-            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
-              <LinkedinLogoIcon size={36} weight="bold" />
-            </a>
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
               <InstagramLogoIcon size={36} weight="bold" />
             </a>
